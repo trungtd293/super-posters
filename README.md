@@ -1,20 +1,20 @@
-# Fantastic Posters
+# Super Posters
 
-A Claude Code skill that generates fantastic posters across **33 distinct visual styles** using OpenAI's GPT Image 2 (via Fal). Auto-picks the right style from your brief, builds a templated prompt, and renders. Now with multi-reference uploads, brand-book PDFs, structured briefs, batch generation, and template replication.
+A skill that generates super posters across **33 distinct visual styles** using OpenAI's GPT Image 2 (via Fal). Auto-picks the right style from your brief, builds a templated prompt, and renders. Now with multi-reference uploads, brand-book PDFs, structured briefs, batch generation, and template replication.
 
 After generation, drop the PNG into **Canva → Magic / Smart Layers** to split foreground, background and text for editing.
 
 ## Quick start
 
 ```bash
-git clone https://github.com/robonuggets/fantastic-posters
-cd fantastic-posters
+git clone https://github.com/trungtd293/super-posters
+cd super-posters
 echo "FAL_KEY=your_fal_key_here" > .env
 node generate.js --list
-node generate.js "annual report cover for a green-energy holding company"
+node generate.js "Annual report cover of a logistics company operating from China to Southeast Asia"
 ```
 
-Then in Claude Code, in this folder, just say: **"make a poster for [brief]"**.
+Then in Antigravity, in this folder, just say: **"make a poster for [brief]"**.
 
 ## What's new in v0.2
 
@@ -31,12 +31,12 @@ Then in Claude Code, in this folder, just say: **"make a poster for [brief]"**.
 ## What's included
 
 ```
-fantastic-posters/
-├── .claude/skills/fantastic-posters/SKILL.md   # The skill — picker rules + style notes
+super-posters/
+├── .agents/skills/super-posters/SKILL.md   # The skill — picker rules + style notes
 ├── styles.js                                   # 33 prompt templates + auto-picker
 ├── generate.js                                 # CLI: node generate.js "<brief>"
 ├── examples/                                   # One sample render per style (PNG)
-├── CLAUDE.md
+├── AGENTS.md
 └── README.md
 ```
 
@@ -128,11 +128,11 @@ For `--template` mode the order is: template (1st) → new hero photo (2nd) → 
 
 ## Subagent fan-out (canonical bulk pattern)
 
-For 10+ briefs, fan out via Claude's Agent tool — one subagent per brief, each running this skill independently:
+For 10+ briefs, fan out via Antigravity's Agent tool — one subagent per brief, each running this skill independently:
 
 ```
 Spawn N subagents. Each runs:
-  fantastic-posters --brief=briefs/{client}.md --refs=hero.jpg,brand.pdf,logo.png
+  super-posters --brief=briefs/{client}.md --refs=hero.jpg,brand.pdf,logo.png
 ```
 
 Subagents are how this skill produces real-client batches at speed.

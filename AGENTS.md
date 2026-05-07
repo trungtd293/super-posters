@@ -1,8 +1,8 @@
-# Fantastic Posters
+# Super Posters
 
-This project gives Claude Code a poster generator backed by 33 hand-tuned visual styles. Reads a brief, picks the matching style, fills the prompt template, and renders via OpenAI's GPT Image 2 (through Fal).
+This project gives Antigravity Code a poster generator backed by 33 hand-tuned visual styles. Reads a brief, picks the matching style, fills the prompt template, and renders via OpenAI's GPT Image 2 (through Fal).
 
-The skill itself lives at `.claude/skills/fantastic-posters/SKILL.md`. The generator is `generate.js` at the project root.
+The skill itself lives at `.agents/skills/super-posters/SKILL.md`. The generator is `generate.js` at the project root.
 
 ## Setup
 
@@ -23,7 +23,7 @@ The skill itself lives at `.claude/skills/fantastic-posters/SKILL.md`. The gener
    - `pdfjs-dist` + `canvas` enable PDF brand-book auto-rendering.
    - `js-yaml` enables YAML structured briefs.
 
-4. From a Claude Code session in this folder, ask: **"make a poster for [your brief]"**.
+4. From a Antigravity Code session in this folder, ask: **"make a poster for [your brief]"**.
 
 ## Manual usage
 
@@ -42,4 +42,4 @@ To split text, foreground and background for editing, open the PNG in **Canva** 
 
 ## Style catalog
 
-33 styles, each with a sample render in `examples/`. See `.claude/skills/fantastic-posters/SKILL.md` for full picker rules and per-style notes.
+33 styles, each with a sample render in `examples/`. See `.agents/skills/super-posters/SKILL.md` for full picker rules and per-style notes.

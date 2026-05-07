@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Fantastic Posters generator.
+ * Super Posters generator.
  *
  * Single-poster modes:
  *   node generate.js "<brief>"                                     # auto-pick style, 1 image

@@ -1,4 +1,4 @@
-// Fantastic Posters — style catalog (33 styles).
+// Super Posters — style catalog (33 styles).
 // Each style has a `build(input)` that returns the final prompt string.
 // `input` is `{ title, subtitle, body, footer, subject, palette }` — all optional.
 // `palette` (if supplied) is injected as a "Strict palette: ..." override clause

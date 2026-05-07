@@ -1,9 +1,9 @@
 ---
-name: fantastic-posters
-description: Generate fantastic posters across 33 distinct visual styles using GPT Image 2 (via Fal). Auto-picks the right style from the user's brief, builds a templated prompt, and renders. Multi-ref + logo + brief + batch + template modes. Triggers on "fantastic posters", "quality posters", "make a poster", "poster style", "generate poster".
+name: super-posters
+description: Generate super posters across 33 distinct visual styles using GPT Image 2 (via Fal). Auto-picks the right style from the user's brief, builds a templated prompt, and renders. Multi-ref + logo + brief + batch + template modes. Triggers on "super posters", "quality posters", "make a poster", "poster style", "generate poster".
 ---
 
-# Fantastic Posters
+# Super Posters
 
 A poster generator with a curated catalog of 33 visual styles. The agent picks the style that fits the brief, builds the prompt, and generates with GPT Image 2 (via Fal). Multi-reference uploads, brand-book PDFs, structured briefs, batch generation, and template replication are all first-class.
 
@@ -132,11 +132,11 @@ For >=5 images or `--quality=high`, the CLI always prompts for confirmation rega
 
 ## Subagent Fan-Out (canonical bulk pattern)
 
-For 10+ briefs, use Claude's Agent tool to fan out — one subagent per brief, each running this skill independently. Example:
+For 10+ briefs, use Antigravity's Agent tool to fan out — one subagent per brief, each running this skill independently. Example:
 
 ```
 Spawn N subagents. Each runs:
-  fantastic-posters --brief=briefs/{client}.md --refs=hero.jpg,brand.pdf,logo.png
+  super-posters --brief=briefs/{client}.md --refs=hero.jpg,brand.pdf,logo.png
 ```
 
 Subagents are how this skill produces real-client batches at speed.

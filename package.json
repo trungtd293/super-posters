@@ -1,7 +1,7 @@
 {
-  "name": "fantastic-posters",
+  "name": "super-posters",
   "version": "0.2.0",
-  "description": "Claude Code skill: generate fantastic posters across 33 visual styles via GPT Image 2. Multi-ref + logo + brief + batch + template modes.",
+  "description": "Claude Code skill: generate super posters across 33 visual styles via GPT Image 2. Multi-ref + logo + brief + batch + template modes.",
   "type": "module",
   "main": "generate.js",
   "scripts": {

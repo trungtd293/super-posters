@@ -1,8 +1,6 @@
 # Super Posters
 
-A skill that generates super posters across **33 distinct visual styles** using OpenAI's GPT Image 2 (via Fal). Auto-picks the right style from your brief, builds a templated prompt, and renders. Now with multi-reference uploads, brand-book PDFs, structured briefs, batch generation, and template replication.
-
-After generation, drop the PNG into **Canva → Magic / Smart Layers** to split foreground, background and text for editing.
+Transform briefs into professional posters across **33 artistic styles**. Featuring automated brand identity recognition from PDFs, template replication, and high-speed batch rendering via GPT Image 2.
 
 ## Quick start
 

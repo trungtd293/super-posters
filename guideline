@@ -1,0 +1,29 @@
+# Hướng dẫn quy trình tạo Poster Sự kiện bằng AI
+
+## Bước 1: Cung cấp Brief và Yêu cầu đề xuất ý tưởng
+Ở bước này, bạn cần cung cấp thông tin sự kiện và yêu cầu AI đưa ra các định hướng thiết kế bằng văn bản trước khi tạo ảnh.
+
+* **Hành động:** Dán nội dung Brief của sự kiện vào khung chat kèm theo câu lệnh (prompt) dưới đây.
+* **Prompt mẫu:** 
+> *"Đây là bản hướng dẫn (brief) về sự kiện của tôi: [Dán nội dung Brief vào đây]. Dựa trên thông tin này, hãy đề xuất cho tôi 3 ý tưởng thiết kế poster. Yêu cầu: 2 mẫu sử dụng các phong cách thiết kế đẳng cấp nhất từ dữ liệu của bạn, và 1 mẫu sáng tạo đột phá (nằm ngoài các thiết kế có sẵn) mà bạn cho là phù hợp nhất với Brief."*
+
+## Bước 2: Duyệt định hướng và Tạo bản nháp (Low-res)
+Sau khi AI phản hồi với mô tả chi tiết về 3 phong cách, bạn sẽ yêu cầu AI xuất ra hình ảnh phác thảo ở chất lượng thấp để duyệt trước bố cục và màu sắc.
+
+* **Hành động:** Yêu cầu tạo ảnh nháp với kích thước cụ thể và cung cấp đường dẫn logo (chỉ cần copy đường dẫn file logo từ máy tính của bạn và dán vào, không cần upload trực tiếp nếu không muốn).
+* **Prompt mẫu:** 
+> *"Tôi đồng ý với các phong cách này. Bây giờ, hãy tạo ảnh nháp (độ phân giải thấp) cho cả 3 mẫu với kích thước [Điền kích thước, ví dụ: 1080x1920]. Đảm bảo tất cả các poster đều phải có logo của tôi. Dưới đây là đường dẫn logo: [Dán URL/Đường dẫn file logo trên máy tính]."*
+
+## Bước 3: Chốt phương án và Xuất file chất lượng cao (High-res)
+Khi đã có 3 bản nháp, bạn hãy xem xét và chọn ra bản mà bạn ưng ý nhất để AI hoàn thiện.
+
+* **Hành động:** Cung cấp lại hình ảnh bản nháp đã chọn (bằng cách upload hoặc dán đường dẫn) và yêu cầu AI nâng cấp chất lượng.
+* **Prompt mẫu:** 
+> *"Tôi chọn bản thiết kế này [Dán đường dẫn ảnh nháp hoặc upload ảnh]. Hãy tạo lại nó với độ phân giải cao (High-res) và chất lượng sắc nét nhất. Ngoài ra, hãy tinh chỉnh lại bố cục như sau: [Điền các yêu cầu thay đổi, ví dụ: 'Làm chữ to lên', 'Đổi màu nền tối hơn', v.v. - Nếu không cần thay đổi thì bỏ qua phần này]."*
+
+---
+
+### 💡 Mẹo nâng cao (Xử lý nhiều Brief cùng lúc)
+Nếu bạn có nhiều sự kiện hoặc cần test nhiều Brief khác nhau, bạn hoàn toàn có thể gộp chúng lại ở **Bước 1**. 
+
+* **Cách làm:** Gửi cùng lúc 2 (hoặc nhiều) Brief vào khung chat và yêu cầu AI: *"Hãy áp dụng quy trình trên để tạo ra các đề xuất cho cả 2 Brief này cùng một lúc."* AI sẽ lần lượt xử lý từng Brief theo đúng cấu trúc bạn đã yêu cầu.
